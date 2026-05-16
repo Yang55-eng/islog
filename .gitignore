@@ -29,3 +29,20 @@ npm-debug.log*
 # 临时文件
 *.tmp
 *.bak
+.cache
+.parcel-cache
+
+# Next.js / Nuxt
+.next
+out
+.nuxt
+.output
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+.vite/
+
+# Coverage
+coverage/
+.nyc_output
